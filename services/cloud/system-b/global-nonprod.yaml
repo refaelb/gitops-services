@@ -1,0 +1,7 @@
+# values shared by every system-a service on cloud, nonprod instance
+# labels are placed on the Deployment, Pods and Service
+labels:
+  system: system-a
+  platform: cloud
+  tier: nonprod
+  owner: payments

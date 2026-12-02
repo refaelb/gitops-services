@@ -1,0 +1,6 @@
+# default values for every environment (generated, nobody edits)
+image:
+  repository: nginx
+  tag: "1.27-alpine"
+service:
+  port: 80

@@ -1,0 +1,3 @@
+replicaCount: 1
+env: qa
+message: "service-a on cloud, qa"
