@@ -1,0 +1,3 @@
+replicaCount: 1
+env: dev
+message: "service-a on cloud, dev"

@@ -1,0 +1,3 @@
+chart: microservice
+environments: [dev]
+namespace: namespace-b

@@ -1,0 +1,7 @@
+# values shared by every system-b service on on-prem, nonprod instance
+# labels are placed on the Deployment, Pods and Service
+labels:
+  system: system-b
+  platform: on-prem
+  tier: nonprod
+  owner: cards

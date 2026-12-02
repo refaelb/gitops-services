@@ -1,0 +1,3 @@
+replicaCount: 1
+env: dev
+message: "service-c on on-prem, dev"
